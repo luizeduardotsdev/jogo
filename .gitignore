@@ -10,3 +10,7 @@ Thumbs.db
 build/
 dist/
 node_modules/
+
+# Godot
+.godot/
+export_presets.cfg
