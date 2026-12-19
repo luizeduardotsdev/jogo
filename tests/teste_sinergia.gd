@@ -9,6 +9,7 @@ var combos: Array = []
 
 
 func _ready() -> void:
+	Mundo.gravar = false
 	Mundo.resetar()
 	Rede.jogadores = {1: {"classe": "paladino"}}
 	var jogo: Node = load("res://cenas/jogo.tscn").instantiate()

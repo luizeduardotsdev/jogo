@@ -9,6 +9,7 @@ var combos := 0
 
 
 func _ready() -> void:
+	Mundo.gravar = false
 	seed(7)  # o chefe sorteia ataques: semente fixa deixa o teste repetível
 	Mundo.resetar()
 	Rede.jogadores = {1: {"classe": "mago"}}

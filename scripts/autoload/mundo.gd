@@ -14,6 +14,8 @@ var habilidades := {"pulo_duplo": false}
 ## Poder base: igual para todo mundo no mesmo ponto do jogo.
 var vida_bonus := 0
 var chefe_derrotado := false
+## Os testes desligam a gravação pra não mexer no save de quem roda.
+var gravar := true
 
 
 func para_dict() -> Dictionary:
@@ -57,7 +59,7 @@ func carregar() -> void:
 
 ## Só o host grava. O mundo inteiro fica numa pasta só (save portátil).
 func salvar() -> void:
-	if not multiplayer.is_server():
+	if not multiplayer.is_server() or not gravar:
 		return
 	DirAccess.make_dir_recursive_absolute(PASTA_SAVE)
 	var f := FileAccess.open(ARQUIVO_SAVE, FileAccess.WRITE)

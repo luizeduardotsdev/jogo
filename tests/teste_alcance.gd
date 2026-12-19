@@ -10,6 +10,7 @@ var falhas := 0
 
 
 func _ready() -> void:
+	Mundo.gravar = false
 	var chao := StaticBody2D.new()
 	var forma := CollisionShape2D.new()
 	var ret := RectangleShape2D.new()
